@@ -21,6 +21,7 @@ Una empresa de retail tiene miles de clientes, pero no sabe cuáles son los más
 Diseño responsivo (escritorio y móvil):
 
 ![Vista móvil](docs/img/movil.png)
+![Vista móvil Gif](docs/img/movil.gif)
 
 Entrenamiento ejecutándose en local:
 
