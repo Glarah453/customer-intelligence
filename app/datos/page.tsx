@@ -30,13 +30,13 @@ export default async function DatosPage() {
 
   return (
     <main className="mx-auto max-w-6xl space-y-6 p-4 sm:p-6">
-      <header>
-        <h1 className="text-xl font-semibold sm:text-2xl">Análisis exploratorio</h1>
-        <p className="text-sm text-gray-500">
-          Online Retail II (UCI Machine Learning Repository) · ventas de un minorista online · agregadas por
-          factura
-        </p>
-      </header>
+      {/* <header> */}
+      {/*   <h1 className="text-xl font-semibold sm:text-2xl">Análisis exploratorio</h1> */}
+      {/*   <p className="text-sm text-gray-500"> */}
+      {/*     Online Retail II (UCI Machine Learning Repository) · ventas de un minorista online · agregadas por */}
+      {/*     factura */}
+      {/*   </p> */}
+      {/* </header> */}
 
       <section className="grid grid-cols-2 gap-3 lg:grid-cols-3">
         {kpis.map((k) => (
