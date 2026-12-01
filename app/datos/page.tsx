@@ -37,6 +37,17 @@ export default async function DatosPage() {
       {/*     factura */}
       {/*   </p> */}
       {/* </header> */}
+      <header>
+        <h1 className="text-xl font-semibold sm:text-2xl">Análisis exploratorio</h1>
+        <p className="text-sm text-gray-500">Exploración de los datos que alimentan los modelos</p>
+      </header>
+
+      <DatasetCard
+        customers={s.customers}
+        orders={s.orders}
+        firstDay={s.first_day}
+        lastDay={s.last_day}
+      />
 
       <section className="grid grid-cols-2 gap-3 lg:grid-cols-3">
         {kpis.map((k) => (
@@ -120,11 +131,11 @@ export default async function DatosPage() {
         <ParetoChart data={d.pareto} />
       </section>
 
-      <p className="text-xs text-gray-400">
-        Fuente: Online Retail II, UCI Machine Learning Repository. Se excluyeron cancelaciones, registros sin cliente
-        y líneas con cantidad o precio menor o igual a cero. Cada fila de órdenes corresponde a una factura (las líneas
-        de producto se agregaron), por lo que no hay análisis por producto.
-      </p>
+      {/* <p className="text-xs text-gray-400"> */}
+      {/*   Fuente: Online Retail II, UCI Machine Learning Repository. Se excluyeron cancelaciones, registros sin cliente */}
+      {/*   y líneas con cantidad o precio menor o igual a cero. Cada fila de órdenes corresponde a una factura (las líneas */}
+      {/*   de producto se agregaron), por lo que no hay análisis por producto. */}
+      {/* </p> */}
     </main>
   );
 }
