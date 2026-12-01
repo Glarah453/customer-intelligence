@@ -148,24 +148,24 @@ Requisitos: Node.js 20 o superior, una base Postgres (el proyecto usa Neon, en s
 3. **Instalar, crear las tablas y cargar los datos:**
 
    ```bash
-   npm install
-   npm run db:push
-   npm run seed
+   pnpm install
+   pnpm run db:push
+   pnpm run seed
    ```
 
 4. **Entrenar los modelos.** Cada script guarda su resultado en la base:
 
    ```bash
-   npm run train:rfm
-   npm run train:kmeans -- --k=5
-   npm run train:clv
-   npm run train:churn
+   pnpm run train:rfm
+   pnpm run train:kmeans -- --k=5
+   pnpm run train:clv
+   pnpm run train:churn
    ```
 
 5. **Levantar la aplicación:**
 
    ```bash
-   npm run dev
+   pnpm run dev
    ```
 
    También se puede entrenar K-Means desde la página `/train`, con `TRAINING_ENABLED=true`.
