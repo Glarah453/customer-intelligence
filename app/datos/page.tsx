@@ -1,3 +1,4 @@
+import DatasetCard from '@/components/dataset-card';
 import SegmentChart from '@/components/segment-chart';
 import { BucketChart, MonthlyChart, ParetoChart } from '@/components/eda-charts';
 import { getEda, type StatKey } from '@/lib/eda';
