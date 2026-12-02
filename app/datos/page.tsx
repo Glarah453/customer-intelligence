@@ -13,6 +13,11 @@ const STAT_META: Record<StatKey, { label: string; money: boolean }> = {
   spend_per_customer: { label: 'Gasto por cliente', money: true },
 };
 
+
+export const metadata = { title: 'Datos' };
+
+
+
 export default async function DatosPage() {
   const d = await getEda();
   const s = d.summary;

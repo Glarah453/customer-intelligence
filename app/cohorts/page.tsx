@@ -1,6 +1,10 @@
 import CohortTable from '@/components/cohort-table';
 import { getCohorts } from '@/lib/cohorts';
 
+
+export const metadata = { title: 'Cohorts' };
+
+
 export default async function CohortsPage() {
   const data = await getCohorts();
 

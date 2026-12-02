@@ -4,6 +4,9 @@ import { getClv } from '@/lib/clv-data';
 const gbp = (n: number) => `£${Math.round(n).toLocaleString('en-GB')}`;
 const signed = (n: number) => `${n >= 0 ? '+' : ''}${(n * 100).toFixed(1)}%`;
 
+
+export const metadata = { title: 'CLV' };
+
 export default async function ClvPage() {
   const d = await getClv();
   if (!d) {
