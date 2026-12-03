@@ -3,8 +3,9 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 const links = [
-  { href: '/', label: 'Segmentos', match: ['/', '/kmeans'] },
+  { href: '/', label: 'Inicio', match: ['/'] },
   { href: '/datos', label: 'Datos', match: ['/datos'] },
+  { href: '/rfm', label: 'Segmentos', match: ['/rfm', '/kmeans'] },
   { href: '/cohorts', label: 'Cohortes', match: ['/cohorts'] },
   { href: '/clv', label: 'CLV', match: ['/clv'] },
   { href: '/churn', label: 'Churn', match: ['/churn'] },
