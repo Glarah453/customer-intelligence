@@ -3,7 +3,7 @@ import SegmentChart from '@/components/segment-chart';
 import { getDashboard, type ModelType } from '@/lib/dashboard';
 
 const tabs: { href: string; model: ModelType; label: string }[] = [
-  { href: '/rfm', model: 'rfm', label: 'RFM (reglas)' },,
+  { href: '/rfm', model: 'rfm', label: 'RFM (reglas)' },
   { href: '/kmeans', model: 'kmeans', label: 'K-Means' },
 ];
 
